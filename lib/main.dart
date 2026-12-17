@@ -2,10 +2,10 @@
 
 void main (){
 
-//Arithmetic(+,-,*,/,%,~/)
-//Relational(==,!=,>,<,<=,>=)
-//Logical(&&,||,!)
-//Conditional(ternary?:)
+/*Arithmetic(+,-,*,/,%,~/)
+Relational(==,!=,>,<,<=,>=)
+Logical(&&,||,!)
+Conditional(ternary?:)*/
 
   var a = "Mehedi + Hasan";
   print(a);
